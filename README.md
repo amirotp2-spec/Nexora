@@ -2,7 +2,7 @@
 
 **Your Digital Tool Universe** — a fast, responsive collection of practical browser-based tools.
 
-Live domain target: `https://nexora.vc.ci`
+Live domain target: `https://nexoraweb.kdns.fr`
 
 ## Included in this starter
 
