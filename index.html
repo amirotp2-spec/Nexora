@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Nexora — a practical collection of free online tools.">
+  <meta name="theme-color" content="#090d18">
+  <title>Nexora — Your Digital Tool Universe</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Nexora home"><span class="brand-mark">N</span><span>NEXORA</span></a>
+    <nav class="nav-links"><a href="#tools" data-i18n="navTools">Tools</a><a href="#about" data-i18n="navAbout">About</a></nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="languageBtn" title="Switch language">EN</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">☼</button>
+      <a class="github-link" href="https://github.com/amirotp2-spec/Nexora" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">A smarter way to get things done</span></div>
+      <h1><span data-i18n="heroLine1">Everything you need.</span><br><span class="gradient-text" data-i18n="heroLine2">One place to create.</span></h1>
+      <p data-i18n="heroText">A growing universe of fast, free and useful tools. No clutter. Just get things done.</p>
+      <div class="hero-search"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search 12+ tools..." autocomplete="off"><kbd>⌘ K</kbd></div>
+      <div class="hero-meta"><span>✦ <b id="toolCount">12</b> <span data-i18n="availableTools">tools available</span></span><span>•</span><span data-i18n="freeForever">Free to use</span></div>
+    </section>
+    <section class="tools-section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow small" data-i18n="workspace">YOUR WORKSPACE</div><h2 data-i18n="popularTools">Explore tools</h2></div><div class="filter-row"><button class="filter active" data-category="all" data-i18n="allTools">All tools</button><button class="filter" data-category="text" data-i18n="text">Text</button><button class="filter" data-category="developer" data-i18n="developer">Developer</button><button class="filter" data-category="generator" data-i18n="generator">Generators</button><button class="filter" data-category="utility" data-i18n="utility">Utilities</button></div></div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No tools found. Try another search.</div>
+    </section>
+    <section class="feature-strip" id="about"><div class="feature-icon">✧</div><div><h3 data-i18n="builtForFocus">Built for focus.</h3><p data-i18n="builtText">Useful tools, thoughtfully designed. Your inputs stay in your browser unless a tool clearly says otherwise.</p></div><span class="feature-tag">NEXORA / 01</span></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">N</span><span>NEXORA</span></a><span>© <span id="year"></span> Nexora. <span data-i18n="footer">Made to make your day easier.</span></span><a href="https://github.com/amirotp2-spec/Nexora" target="_blank" rel="noreferrer">Open source project ↗</a></footer>
+  <div class="modal-backdrop" id="toolModal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><div class="eyebrow small" id="modalCategory">NEXORA TOOL</div><h2 id="modalTitle">Tool</h2></div><button class="icon-btn close-btn" id="closeModal" aria-label="Close">×</button></div><div id="toolContent"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js"></script>
+</body></html>
