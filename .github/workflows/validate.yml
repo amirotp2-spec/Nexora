@@ -1,0 +1,25 @@
+name: Validate Nexora
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/app.js
+          node --check functions/api/health.js
+          node --check functions/api/feedback.js
+      - name: Check required files
+        run: |
+          test -f index.html
+          test -f wrangler.toml
+          test -f migrations/0001_init.sql
+          echo "Nexora project structure is valid."
