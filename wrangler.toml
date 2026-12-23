@@ -5,7 +5,7 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "nexora-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "a608bb0f-7afc-45d4-88db-416ac2a024e3"
 migrations_dir = "migrations"
 
 # Optional: add a KV namespace only when the project starts using KV.
